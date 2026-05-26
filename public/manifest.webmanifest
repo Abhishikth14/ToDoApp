@@ -1,0 +1,18 @@
+{
+  "name": "Planora Smart ToDo Workspace",
+  "short_name": "Planora",
+  "description": "A local-first planner for tasks, routines and focus sessions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1529",
+  "theme_color": "#131b31",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
